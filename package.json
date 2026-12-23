@@ -1,0 +1,23 @@
+{
+  "name": "farmkit-livestock",
+  "version": "0.1.0",
+  "description": "Dependency-free livestock record calculations and scheduling utilities",
+  "type": "module",
+  "license": "MIT",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/cattle.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "keywords": ["livestock", "agriculture", "farm-management", "cattle", "farmkit"],
+  "author": "yousseffayed3-boop"
+}
